@@ -682,7 +682,9 @@
         submitBtn.textContent = 'إنشاء حساب والدخول';
       }
     };
-    function getAccountDocRef(username) { return doc(fbDb, 'artifacts', appId, 'public', 'data', `safi_account_${username}`); }
+    function getAccountDocRef(username) {
+      return doc(fbDb, 'artifacts', appId, 'public', 'safi_accounts', `account_${username}`);
+    }
 
     async function initCloudConnection() {
       try {
