@@ -683,7 +683,7 @@
       }
     };
     function getAccountDocRef(username) {
-      return doc(fbDb, 'artifacts', appId, 'public', 'safi_accounts', `account_${username}`);
+      return doc(fbDb, 'safi_pharm_accounts', `account_${username}`);
     }
 
     async function initCloudConnection() {
